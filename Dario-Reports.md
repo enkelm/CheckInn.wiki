@@ -18,4 +18,9 @@ Since we finished the first draft we started working with the second draft revis
 #  Week 6
 *** 
 MIDTERM WEEK
+#  Week 7
+*** 
+This week, I worked closely with Armend on our project requirements. Together, we successfully added 10 functional requirements. Additionally, we finished all the tasks outlined in section 2 of the project, which involved providing a comprehensive description of the product or service we are working on.
+
+Furthermore, we developed 17 user scenarios, and did the extended list for each one of them, after that we worked and finished all user cases.
 
