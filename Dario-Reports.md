@@ -22,5 +22,8 @@ MIDTERM WEEK
 *** 
 This week, I worked closely with Armend on our project requirements. Together, we successfully added 10 functional requirements. Additionally, we finished all the tasks outlined in section 2 of the project, which involved providing a comprehensive description of the product or service we are working on.
 
-Furthermore, we developed 17 user scenarios, and did the extended list for each one of them, after that we worked and finished all user cases.
+Furthermore, we developed 17 user scenarios, and did an extended list for each one of them, after that we worked and finished all user cases.
 
+#Week 8
+***
+During this week, after receiving feedback earlier I focused on expanding the descriptions of all user cases to at least one paragraph. Once I finished that, I proceeded to identify the specific actions performed by each individual and actions performed by all of them together, this would help me in making the user case diagrams later on  (will also help the rest of the group with making the rest of the diagrams too). Additionally, we held a meeting where we discussed the upcoming task for week 9, where we believe that all diagrams will be completed (until section 4.5).
