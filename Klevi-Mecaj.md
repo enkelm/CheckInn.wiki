@@ -1,1 +1,33 @@
+# Week 8 
+
+During this week, the team engaged in a comprehensive discussion covering various aspects of the project. The team focused on defining the functional and non-functional requirements of the project. A general use case diagram was created to visualize the relationships between different actors and use cases in the system. The team worked on designing the ERD, which represents the entities, relationships, and attributes of the database. DFDs were discussed to illustrate the flow of data within the system. Activity diagrams were used to depict the workflow and sequence of activities in various scenarios within the system. State diagrams were created to represent the different states that an object or system can transition through. Sequence diagrams were used to illustrate the interactions between different components or objects over time, showcasing the sequence of messages exchanged. The team discussed interaction diagrams, such as collaboration diagrams or communication diagrams. Class diagrams were created to represent the structure and relationships between different classes in the system. The team worked on designing component diagrams to illustrate the different components and their dependencies. These discussions and diagramming activities helped the team gain a comprehensive understanding of the project's requirements, design, and architecture, ensuring a solid foundation for the development process. 
+
+#Week 7 
+
+During the discussion in 7th week, the team delved deeper into the progress of the project, focusing not only on the code but also on other aspects. The meeting began with each team member presenting their individual work, allowing everyone to share their accomplishments and updates. After each presentation, the team engaged in a constructive feedback session, providing comments and suggestions on each other's work. By discussing the progress from both the code and other relevant perspectives, the team gained a comprehensive understanding of the project's development. This holistic approach ensures that all aspects of the project are considered and aligned with the overall objectives.
+
+# Week 6 
+
+Midterm Week 
+
+# Week 5
+
+During this meeting, the team focused on creating the first working draft of the project. The goal was to define the project in a concrete and concise manner. In the working draft, each team member would document their contributions to the development of the project, as well as outline the overall idea of the project and the steps required for its realization. This collaborative effort in creating the working draft allowed the team to have a comprehensive overview of the project and ensured that everyone's contributions and progress were documented. It also provided a clear structure for organizing and tracking the project's development, making it easier to identify the next steps and milestones. By actively discussing and refining the working draft, the team was able to establish a shared understanding of the project's goals and objectives. This collaborative documentation process sets a solid foundation for the project's continued development and ensures that all team members are aligned in their understanding of the project's direction.
+
+# Week 4 
+
+During the fourth week, the team shifted its focus towards the technical aspects of the project's creation. This included discussions about the database structure, defining entities, and specifying their individual properties. To ensure smooth progress, the team made a decision to assign specific areas of responsibility to each team member for the requirements component.
+In y case, took the responsibility of implementing a portion of the business logic, specifically related to the functionality of the Airbnb-style platform or Saas application. After completing your assigned task, I presented my ideas and concepts to the group, allowing for valuable feedback and discussion. This collaborative feedback session enabled the team to establish a clear direction for the project, ensuring that everyone was aligned and working towards the same goals.
+By actively involving all team members, discussing ideas, and sharing progress updates, your team demonstrates a strong commitment to effective collaboration. This team effort and open communication play a vital role in maintaining project coherence and moving forward successfully.
+
+# Week 3 
+
+During the meeting, the team had a broad discussion about the general idea of the project. It's great to hear that you agreed to enhance your knowledge in React, as it will be valuable for the front-end development. A positive aspect of your team's approach was sharing the workload and considering the comfort level of each member with their assigned programming tasks. By ensuring that everyone is comfortable with their respective roles, you can create a productive and collaborative work environment. The decision to start with the front-end part indicates a well-structured approach, as it allows for the early development of the user interface and overall user experience.
+
+# Week 2 
+
+During the meeting in the second week, the focus of the discussion was on selecting the technologies for the project's development. Considering that the majority of the group had experience with React for front-end development and .NET for back-end development, the decision was made to utilize these technologies for our project. React was chosen for its robust front-end capabilities, while .NET was selected for its powerful back-end functionalities. This choice was made to leverage the team's existing expertise and to ensure a smooth and efficient development process.
+
 # Week 1 
+
+During the initial meeting in the first week, the primary agenda was to brainstorm and define the project idea. Each team member presented their own ideas, which included the development of an online marketplace platform, a community platform, and a Software-as-a-Service (SaaS) application. After a thorough discussion, the unanimous decision was to proceed with the creation of a SaaS application. Specifically, the focus of the SaaS application would be on managing hotels and complexes. As a result, the team decided to develop an Airbnb-style platform that would allow users to list hotels and rentals, providing a convenient and efficient way for property owners and potential guests to connect and engage in transactions.
