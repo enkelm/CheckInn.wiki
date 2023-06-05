@@ -30,4 +30,10 @@ During this week, after receiving feedback earlier I focused on expanding the de
 
 # Week 9
 ***
-In week 9, I received valuable feedback on our project, which allowed me to make improvements. One significant enhancement was the addition of three new user case scenarios, which further enriched the project's functionality and addressed specific user needs. I carefully compiled a comprehensive user case scenarios list, ensuring that all relevant interactions and system responses were adequately captured. Moreover, I made revisions to the user case diagrams, incorporating the new scenarios and adjusting the visuals to accurately reflect the updated functionality.
+During week 9, I made significant progress in our project by completing all the state diagrams. These diagrams provide a visual representation of how our system transitions between different states based on user interactions and system events. By creating these state diagrams, we gained a deeper understanding of the project's internal behavior and were able to identify any potential issues or optimizations.
+
+Additionally, I dedicated time to reworking the user case extended. This involved refining and expanding the user case scenarios, ensuring they accurately captured the various steps and interactions involved in the system. By improving the user case extended, we aimed to provide a more comprehensive and detailed overview of the project's functionality.
+
+# Week 10
+***
+In week 10, I received valuable feedback on our project, which allowed me to make improvements. One significant enhancement was the addition of three new user case scenarios, which further enriched the project's functionality and addressed specific user needs. I carefully compiled a comprehensive user case scenarios list, ensuring that all relevant interactions and system responses were adequately captured. Moreover, I made revisions to the user case diagrams, incorporating the new scenarios and adjusting the visuals to accurately reflect the updated functionality.
