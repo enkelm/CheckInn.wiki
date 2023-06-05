@@ -14,7 +14,7 @@ I started learning React and revisiting my knowledge on ES6 JAVASCRIPT so when w
 we began to concentrate on the technical facets of its creation. We started talking about the database, entities, and their individual properties. We made the decision to assign each team member a distinct area of responsibility for the requirements component so that we could make sure the project was moving forward successfully. In my situation, Sara Maritir and I collaborated to address the functional needs. After finishing our individual portions, we presented our work to the group and got feedback on our concepts. We were able to define a clear direction for the project thanks to this team effort, and it made sure that everyone was on the same page moving forward.I also did the format for the draft #1
 #  Week 5
 *** 
-Since we finished the first draft we started working with the second draft revising the first draft and adding more information for the second draft....
+Throughout the week, we made progress on our project by making it more comprehensive and user-friendly. After completing the initial draft, we focused on refining and expanding it to create a second draft. In addition to revising the content, I also began working on user case diagrams. These diagrams help us visualize how different users will interact with our project, making it easier to understand and design for their needs. By incorporating user case diagrams, we aim to enhance the usability and effectiveness of our project.
 #  Week 6
 *** 
 MIDTERM WEEK
@@ -24,6 +24,10 @@ This week, I worked closely with Armend on our project requirements. Together, w
 
 Furthermore, we developed 17 user scenarios, and did an extended list for each one of them, after that we worked and finished all user cases.
 
-#Week 8
+# Week 8
 ***
 During this week, after receiving feedback earlier I focused on expanding the descriptions of all user cases to at least one paragraph. Once I finished that, I proceeded to identify the specific actions performed by each individual and actions performed by all of them together, this would help me in making the user case diagrams later on  (will also help the rest of the group with making the rest of the diagrams too). Additionally, we held a meeting where we discussed the upcoming task for week 9, where we believe that all diagrams will be completed (until section 4.5).
+
+# Week 9
+***
+In week 9, I received valuable feedback on our project, which allowed me to make improvements. One significant enhancement was the addition of three new user case scenarios, which further enriched the project's functionality and addressed specific user needs. I carefully compiled a comprehensive user case scenarios list, ensuring that all relevant interactions and system responses were adequately captured. Moreover, I made revisions to the user case diagrams, incorporating the new scenarios and adjusting the visuals to accurately reflect the updated functionality.
