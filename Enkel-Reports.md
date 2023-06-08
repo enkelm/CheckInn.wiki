@@ -19,7 +19,7 @@ Main dependencies of the backend include:
 ● Serilog - for logging of API operations
 ● JWT authentication with custom policies
 
-# # Week 5
+# Week 5
 ________________________________________
 As for the architecture of the project, the current standard of N-Teir architecture and the repository pattern were followed. Most of the operations on the database are operated asynchronous to maximize efficiency.
 As for the code regarding actual operations, most of this code was done in a collaborative manner with overseeing by me for efficiency, non-standard practices and mistakes. Any code done entirely by me has either been written with other members present, or explained after the fact, to maximize inclusion in and understanding of the project.
