@@ -41,3 +41,12 @@ I continued my work on the backend together with Sara, specifically focusing on 
 Additionally, I dedicated time to implementing an automatic reservation cancellation mechanism. This feature automatically cancels reservations once their end date has passed, freeing up the accommodation or room for other potential bookings.
 To implement the automatic reservation cancellation mechanism, we conducted research on Hangfire. Hangfire is a widely-used library that facilitates background job processing in .NET applications. It provides a simple and efficient way to schedule recurring tasks and perform background processing, making it well-suited for automating the cancellation of reservations based on their end dates.
 By leveraging Hangfire, we were able to set up a background job that periodically checks the end dates of reservations and automatically cancels them once they have expired. This eliminates the need for manual intervention and ensures that the system efficiently manages reservation availability
+
+# Week 11
+________________________________________
+
+During this week, Dario and I collaborated closely to finalize the data flow diagrams for our project. I specifically focused on Level 0 diagrams, which provide a high-level overview of the data flow within the system.
+
+By analyzing the system's functionalities and interactions, I identified the key processes and entities involved in the data flow. This included understanding the input sources, data transformations, storage mechanisms, and output destinations within the system.
+
+With this information, I constructed the Level 0 data flow diagrams, which illustrate the overall flow of data between various components and external entities. These diagrams provide a concise representation of how data is received, processed, and distributed within the system.
