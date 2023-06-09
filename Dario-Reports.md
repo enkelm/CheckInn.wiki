@@ -40,6 +40,10 @@ In week 10, I received valuable feedback on our project, which allowed me to mak
 # Week 11
 ***
 
-
+During week 11 of my project, I focused on working with diagrams to enhance my understanding of the system. I started by creating Data Flow Diagrams (DFDs) at both level 0 and level 1. These diagrams break down the processes and data flows in more detail.
+Additionally, I revisited state diagrams.
+To further capture the system's structure and relationships, I also worked with object diagrams. 
 # Week 12
 ***
+During the final week the focus was to finalize the project requirements so it was ready for printing.I reviewed the format and made sure everything was correct.
+Additionally I finished DFD level 2.0 from the previous week , since it was more complicated. 
